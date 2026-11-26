@@ -65,14 +65,19 @@ interface Project extends Entity {
 }
 
 // Use Repository Instances
-const taskRepository = new InMemoryRepository<Task>();
-const userRepository = new InMemoryRepository<User>();
-const projectRepository = new InMemoryRepository<Project>();
+const taskRepository = new InMemoryRepository< Task >();
+const userRepository = new InMemoryRepository< User >();
+const projectRepository = new InMemoryRepository< Project >();
 
 
 // Provide the Task Service logic
 class TaskService {
-    constructor(private repository: Repository<Task>) {}
+
+    private repository: Repository< Task >;
+
+    constructor( repository: Repository< Task > ) {
+        this.repository = repository
+    }
 
     createTask(
         title: string,
