@@ -28,38 +28,38 @@
 
 // -----------------------------------------------------------------
 
-// 2 - Union Type 
+// 2 - Union Type
 
-let unionValue: number | string = 10;
-unionValue = '10';
+// let unionValue: number | string = 10;
+// unionValue = '10';
 
-let status: 'Success ✅' | 'Error ❌' | 'Pending 🔃' = 'Pending 🔃';
+// let status: 'Success ✅' | 'Error ❌' | 'Pending 🔃' = 'Pending 🔃';
 
-status = 'Pending 🔃';
-status = 'Error ❌';
-status = 'Success ✅';
-console.log(status)
+// status = 'Pending 🔃';
+// status = 'Error ❌';
+// status = 'Success ✅';
+// console.log(status)
 
-// 2.1 - Arrays
+// // 2.1 - Arrays
 
-const books = ['1984' ,'Tale Of The 2 Cities' ,'Alchemist','Can Not Hurt Me'];
+// const books = ['1984' ,'Tale Of The 2 Cities' ,'Alchemist','Can Not Hurt Me'];
 
-let theBook: string | undefined; 
+// let theBook: string | undefined; 
 
-for (let book of books) { // 'of' for arrays[]
-    if (book === 'Alchemist'){
-        theBook = book;
-        theBook = theBook.toLocaleUpperCase();
-        break;
-    }
-}
+// for (let book of books) { // 'of' for arrays[]
+//     if (book === 'Alchemist'){
+//         theBook = book;
+//         theBook = theBook.toLocaleUpperCase();
+//         break;
+//     }
+// }
 
 // the (?) cause we declared a union type for theBook
 // so it can be undefined so if it's undefined it returns undefined
-console.log(theBook?.length);
+// console.log(theBook?.length);
 
 // for loop ('in' for objects{})
-const product = {title: 'toothbrush' , price: 50};
+// const product = {title: 'toothbrush' , price: 50};
 // for (const key in product){
 //     console.log(`${key}: ${product[key]}`)
 // }
@@ -68,6 +68,39 @@ const product = {title: 'toothbrush' , price: 50};
 //         console.log(`${key}: ${product[key]}`)
 //     }
 // }
-for( const [key, value] of Object.entries(product)){
-    console.log(`${key}: ${value}`)
-}
+// for( const [key, value] of Object.entries(product)){
+//     console.log(`${key}: ${value}`)
+// }
+// // --------------------------------------------
+
+// let product1 = {title:'Laptop' , price:100};
+// let product2 = {title:'TV' , price:400};
+// let product3 = {title:'Cup' };
+
+// let products: {readonly title:string ; price?: number}[] = [product1, product2 , product3]
+
+// console.log(products)
+
+// FUnctions
+
+// function discount(price: number): number{
+//     return price * 0.9;
+// }
+
+// let finalPrice = discount(100);
+// console.log(finalPrice)
+
+// let arrayOfName: string[] = ['Ahmed' , 'Amr', 'Omar' , "Zaki"];
+
+// function isName(name: string): boolean{
+//     return  arrayOfName.includes(name)
+// }
+
+// let checkedName: string = 'Daivd';
+
+// if (isName(checkedName)){
+//     console.log(`${checkedName}: Is In The List`)
+// } else {
+//     console.log(`${checkedName}: Is Not On The List`)
+// }
+
