@@ -104,3 +104,75 @@
 //     console.log(`${checkedName}: Is Not On The List`)
 // }
 
+// function calculatePrice(price: number, discount?: number){
+//     return price - (discount || 0);
+// }
+
+// let priceAfterDiscount = calculatePrice(100 ,20);
+// console.log(`The Price After Discount: ${priceAfterDiscount}`) // OutPut: 80
+
+// function calculateScore(
+//     initialScore: number,
+//     penaltyPoints: number = 0
+// ): number {
+//     return initialScore - penaltyPoints;
+// }
+
+// let scorePenalty = calculateScore(100,20);
+// let scorewithoutPenalty = calculateScore(100);
+// console.log(`The Score After Penalty: ${scorePenalty}`) // OutPut: 80
+// console.log(`The Score Without Penalty: ${scorewithoutPenalty}`) // OutPut: 100
+
+// function sum(message:string , ...numbers:number[]): string{
+//     const doubled = numbers.map((num) => num * 2);
+//     console.log(doubled);
+
+//     let total = numbers.reduce((accum , current) => {
+//         return accum + current;
+//     } , 0)
+
+//     return `${message} ${total}`
+// }
+
+// let result = sum('The Total Is ..' , 1,2,3,4,5)
+// console.log(result)
+// -------------------------------------------------
+// function processInput(input: string | number){
+//     if (typeof input === "number"){
+//         // const multiple = input * 2;
+//         // console.log(multiple)
+//         console.log(input * 2)
+//     } else {
+//         // const stringInput = input.toLocaleUpperCase();
+//         // console.log(stringInput)
+//         console.log(input.toLocaleUpperCase())
+//     } 
+// }
+
+// processInput("amr");
+// processInput(12);
+// --------------------------------------------------
+/**Function - Objects as Function Parameters */
+function createEmployee({ id }: { id: number }):{
+    id: number;
+    isActive: boolean;
+} {
+    return { id, isActive: id % 2 === 0}
+}
+
+const first = createEmployee({ id: 1});
+const second = createEmployee({ id: 2});
+
+console.log(first , second);
+
+function createStudent( student: {id: number , name: string}) {
+    console.log(
+        `Welcome! ${student.name.toLocaleUpperCase()}`
+    );
+}
+
+const newStudent ={
+    id: 1,
+    name: 'Ahmed'
+};
+createStudent(newStudent)
