@@ -153,26 +153,75 @@
 // processInput(12);
 // --------------------------------------------------
 /**Function - Objects as Function Parameters */
-function createEmployee({ id }: { id: number }):{
+// function createEmployee({ id }: { id: number }):{
+//     id: number;
+//     isActive: boolean;
+// } {
+//     return { id, isActive: id % 2 === 0}
+// }
+
+// const first = createEmployee({ id: 1});
+// const second = createEmployee({ id: 2});
+
+// console.log(first , second);
+
+// function createStudent( student: {id: number , name: string}) {
+//     console.log(
+//         `Welcome! ${student.name.toLocaleUpperCase()}`
+//     );
+// }
+
+// const newStudent ={
+//     id: 1,
+//     name: 'Ahmed',
+//     age: 22
+// };
+// createStudent(newStudent)
+// ---------------------------------------------------------
+// function processData(
+    //     input: string | number ,
+//     config: {reverse: boolean} = {reverse: true}
+// ): string | number{
+    //     if( typeof input === "number"){
+//         return input * input
+//     } else {
+//         return config.reverse
+//             ? input.toUpperCase().split('').reverse().join('')
+//             : input.toUpperCase()
+//     }
+// }
+// console.log(processData(10));
+// console.log(processData("Hellow Adam"));
+// ---------------------------------------------------------
+/**Type Alias */
+
+type User = {
     id: number;
-    isActive: boolean;
-} {
-    return { id, isActive: id % 2 === 0}
+    name: string;
+    age: number
 }
 
-const first = createEmployee({ id: 1});
-const second = createEmployee({ id: 2});
-
-console.log(first , second);
-
-function createStudent( student: {id: number , name: string}) {
-    console.log(
-        `Welcome! ${student.name.toLocaleUpperCase()}`
-    );
-}
-
-const newStudent ={
+const adam: User = {
     id: 1,
-    name: 'Ahmed'
-};
-createStudent(newStudent)
+    name: 'Adam',
+    age: 29
+}
+const amr: User = {
+    id: 2,
+    name: 'Amr',
+    age: 20
+}
+const khaled: User = {
+    id: 3,
+    name: 'Khaled',
+    age: 30
+}
+
+function creatUser(user : User): User {
+    console.log(`Welcome! ${user.name}`)
+    return user;
+}
+
+creatUser(adam);
+creatUser(amr);
+creatUser(khaled);
