@@ -225,3 +225,15 @@ function creatUser(user : User): User {
 creatUser(adam);
 creatUser(amr);
 creatUser(khaled);
+
+// type Theme = 'Light' | 'Dark'
+
+// let theme: Theme;
+// theme = 'Light'
+// theme = 'Dark'
+
+// function setTheme(t: Theme): Theme{
+//     return theme = t;
+// }
+
+// setTheme('Dark')
