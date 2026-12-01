@@ -4,6 +4,9 @@ interface Book {
     price: number;
     author: string;
     genre?: string;
+    // methods
+    printPrice(): void;
+    printInfo(message: string): string;
 }
 
 const cleanCode: Book = {
@@ -11,8 +14,17 @@ const cleanCode: Book = {
     title: 'Clean Code',
     price: 199,
     author: 'David',
-    genre: 'Programming'
+    genre: 'Programming',
+    printPrice(){
+        console.log(this.price)
+    },
+    printInfo(message){
+        return(
+            `${this.title} Written By ${this.author} , Note ${message}`
+        )
+    }
 }
 
-cleanCode.price = 210;
-console.log(cleanCode.price)
+cleanCode.printPrice();
+const result = cleanCode.printInfo('Is A Good Programming Book');
+console.log(result)
