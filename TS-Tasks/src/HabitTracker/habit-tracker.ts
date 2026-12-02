@@ -1,21 +1,23 @@
+const Habits: Object[] = [];
+
 interface Habit {
     readonly id: number;
     name: string;
     from:  Date;
-    to: Date;
     duration: number;
-    printInfo(): void;
+    printInfo(): string;
 }
 
 const Reading: Habit = {
     id: 1,
     name: 'Reading',
     from: new Date(),
-    to: new Date(),
     duration: 60,
     printInfo() {
-        return `${this.name} Will Start At ${this.from.toLocaleTimeString()}
-        and Ends At ${this.to.toLocaleTimeString()}`
+        const min = this.duration * 60 * 1000;
+        const end = new Date(this.from.getTime() + min).toLocaleTimeString()
+        return `${this.name} Starts ${this.from.toLocaleTimeString()} 
+        and Ends At ${end}`
     }
 }
 
