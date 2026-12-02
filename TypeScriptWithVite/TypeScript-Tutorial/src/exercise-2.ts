@@ -70,3 +70,40 @@
 // console.log(ipad.upgradeRam(4+4));
 
 // Challenge-2
+
+// interface Person {
+//     name: string;
+// }
+
+// interface DogOwner extends Person {
+//     dogName: string;
+// }
+
+// interface Manager extends Person {
+//     managePeople(): void;
+//     deleteTasks(): void;
+// }
+
+// const employee: Person | DogOwner | Manager = getEmployee()
+// console.log(employee);
+
+// function getEmployee(): Person | DogOwner | Manager{
+//     const random = Math.random();
+//     if( random < 0.33){
+//         return {
+//             name: 'David'
+//         }
+//     } else if (random < 0.66) {
+//         return{
+//             name: 'Ahmed',
+//             dogName: 'Thunder'
+//         }
+//     } else {
+//         return{
+//             name: 'Bob',
+//             managePeople: () => console.log("Managing People ..."),
+//             deleteTasks: () => console.log("Deleting Tasks ..."),   
+//         }
+//     }
+
+// }
