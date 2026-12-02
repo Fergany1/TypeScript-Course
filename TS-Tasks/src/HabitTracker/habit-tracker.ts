@@ -1,20 +1,21 @@
 interface Habit {
     readonly id: number;
     name: string;
-    from: string;
-    to: string;
-    duration: string;
+    from:  Date;
+    to: Date;
+    duration: number;
     printInfo(): void;
 }
 
 const Reading: Habit = {
     id: 1,
     name: 'Reading',
-    from: '1:00 PM',
-    to: '2:00 PM',
-    duration: '60 minutes',
+    from: new Date(),
+    to: new Date(),
+    duration: 60,
     printInfo() {
-        return `${this.name} Will Start At ${this.from} and Ends At ${this.to}`
+        return `${this.name} Will Start At ${this.from.toLocaleTimeString()}
+        and Ends At ${this.to.toLocaleTimeString()}`
     }
 }
 
