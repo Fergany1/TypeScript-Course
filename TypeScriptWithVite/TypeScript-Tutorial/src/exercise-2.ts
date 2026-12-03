@@ -71,6 +71,7 @@
 
 // Challenge-2
 
+// 1- Declaring Interfaces
 interface Person {
     name: string;
 }
@@ -84,9 +85,11 @@ interface Manager extends Person {
     deleteTasks(): void;
 }
 
+// 3-Declaring Instances To inherit/extends from the interfaces 
 const employee: Person | DogOwner | Manager = getEmployee()
 console.log(employee);
 
+// 2-Decaliring Functions
 function getEmployee(): Person | DogOwner | Manager{
     const random = Math.random();
     if( random < 0.33){
@@ -110,10 +113,10 @@ function getEmployee(): Person | DogOwner | Manager{
 
 // Challeng-3
 
-function isManager(obj:Person | Manager | DogOwner): obj is Manager {
+function isManager(obj:Person | Manager | DogOwner): obj is DogOwner {
     return 'managePeople' in obj
 }
 
 if(isManager(employee)) {
-    employee.deleteTasks();
+    employee.dogName;
 }
