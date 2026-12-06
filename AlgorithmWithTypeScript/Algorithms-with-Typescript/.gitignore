@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Cache
+.cache/
+
+# Coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.settings
+.project
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Misc
+*.seed
+*.csv
+*.dat
+*.out
+*.pid
+*.gz
+pids
+logs
+results
+lib-cov
+
+# Generated book output (legacy)
+book/html/
+book/pdf/
+
+# Generated PDF figures (converted from SVG by build-pdf.sh)
+book/chapters/figures/*.pdf
