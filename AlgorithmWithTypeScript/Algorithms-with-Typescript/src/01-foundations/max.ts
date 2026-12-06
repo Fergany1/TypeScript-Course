@@ -5,15 +5,28 @@
  * Time complexity: O(n)
  * Space complexity: O(1)
  */
-export function max(elements: number[]): number | undefined {
-  let result: number | undefined;
+// export function max(elements: number[]): number | undefined {
+//   let result: number | undefined;
 
-  for (const element of elements) {
-    if (result === undefined || element > result) {
-      result = element;
+//   for (const element of elements) {
+//     if (result === undefined || element > result) {
+//       result = element;
+//     }
+//   }
+//   return result;
+// }
+
+// console.log(max([2,3,4,6]));
+
+export function max(elements: number[]): number | undefined {
+  let reuslt: number | undefined;
+  for(const element of elements){
+    if(reuslt === undefined || element > reuslt){
+      reuslt = element
     }
   }
-  return result;
+  return reuslt;
 }
 
-console.log(max([2,3,4,6]));
+console.log(max([1,3,4,5]));
+
