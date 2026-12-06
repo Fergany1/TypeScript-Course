@@ -13,4 +13,8 @@ describe('max', () => {
   it('should return undefined when called with empty array', () => {
     expect(max([])).toBe(undefined);
   });
+
+  it('Should it returns the biggest number in the array' , () => {
+    expect(max([-2,-4,-6,-7,-8])).toBe(-2)
+  })
 });
