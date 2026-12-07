@@ -22,6 +22,15 @@ describe('sieve of eratosthenes', () => {
       it('should return all prime numbers before n > 2, n is prime', () => {
         expect(func(5)).toEqual([2, 3, 5]);
       });
+
+      it('Should return all prime numbers up to 12 ' , () => {
+        expect(func(12)).toEqual([2,3,5,7,11])
+      });
+
+      it('Should return an empty list ' , () => {
+        expect(func(0)).toEqual([])
+        expect(func(-5)).toEqual([])
+      });
     });
   }
 });

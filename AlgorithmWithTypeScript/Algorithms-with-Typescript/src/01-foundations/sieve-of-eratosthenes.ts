@@ -31,22 +31,42 @@ function isPrime(number: number): boolean {
  * Space complexity: O(n)
  */
 export function primesUpTo(number: number): number[] {
+  // const isPrimeNumber: boolean[] = [];
+  // const primes: number[] = [];
+  // let current = 2;
+
+  // for (let i = 2; i <= number; i++) {
+  //   isPrimeNumber[i] = true;
+  // }
+
+  // while (current <= number) {
+  //   if (isPrimeNumber[current]) {
+  //     primes.push(current);
+  //     for (let j = 2 * current; j <= number; j += current) {
+  //       isPrimeNumber[j] = false;
+  //     }
+  //   }
+  //   current++;
+  // }
+  // return primes;
+
   const isPrimeNumber: boolean[] = [];
   const primes: number[] = [];
   let current = 2;
 
-  for (let i = 2; i <= number; i++) {
-    isPrimeNumber[i] = true;
+  for (let i = 2 ; i <= number ; i++){
+    isPrimeNumber[i] = true // 1. initiating all numbers are true
   }
 
-  while (current <= number) {
-    if (isPrimeNumber[current]) {
-      primes.push(current);
-      for (let j = 2 * current; j <= number; j += current) {
-        isPrimeNumber[j] = false;
+  while ( current <= number) {
+    if (isPrimeNumber[current]){
+      primes.push(current)
+      // 2. mark all mulitples as False (not Prime) (sieving)
+      for (let j = 2 * current ; j <= number ; j += current){
+        isPrimeNumber[j] = false
       }
     }
-    current++;
+    current ++
   }
-  return primes;
+  return primes
 }
