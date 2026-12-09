@@ -18,15 +18,25 @@
 
 // console.log(max([2,3,4,6]));
 
-export function max(elements: number[]): number | undefined {
+// export function max(elements: number[]): number | undefined {
+//   let reuslt: number | undefined;
+//   for(const element of elements){
+//     if(reuslt === undefined || element > reuslt){
+//       reuslt = element
+//     }
+//   }
+//   return reuslt;
+// }
+
+export function min(elements: number[]): number | undefined {
   let reuslt: number | undefined;
   for(const element of elements){
-    if(reuslt === undefined || element > reuslt){
+    if(reuslt === undefined || element < reuslt){
       reuslt = element
     }
   }
   return reuslt;
 }
 
-console.log(max([1,3,4,5]));
+console.log(min([4,7,2,0]));
 
