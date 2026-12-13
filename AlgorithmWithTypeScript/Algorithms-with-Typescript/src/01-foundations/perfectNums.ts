@@ -1,34 +1,32 @@
-export function isPerfect(n: number): boolean {
-  if (n <= 1) {
-    return false;
-  }
-
-  let sum = 1; // 1 is always a proper divisor for n > 1
-  const limit = Math.floor(Math.sqrt(n));
-
-  for (let i = 2; i <= limit; i++) {
-    if (n % i === 0) {
-      sum += i;
-      const partner = n / i;
-      // Avoid adding the same divisor twice if n is a perfect square
-      if (partner !== i) {
-        sum += partner;
-      }
+export function isPerfect(num: number): boolean {
+    if(num <= 1){
+        return false
     }
-  }
 
-  return sum === n;
+    let sum = 1;
+    const limit = Math.floor(Math.sqrt(num));
+
+    for(let i = 2; i <= limit ; i++){
+        if(num % i === 0){
+            sum += i;
+            const partner = num/i;
+
+            if(partner !== i){
+                sum += partner
+            }
+        }
+    }
+    return sum === num
 }
 
-export function findPerfectNumbersUpTo(max: number): number[] {
-  const perfectNumbers: number[] = [];
-  for (let current = 2; current <= max; current++) {
-    if (isPerfect(current)) {
-      perfectNumbers.push(current);
+export function perfectNums(max: number):number[] {
+    const perfectN: number[] = []
+    for(let current = 2 ; current <= max ; current++){
+        if(isPerfect(current)){
+            perfectN.push(current)
+        }
     }
-  }
-  return perfectNumbers;
+    return perfectN
 }
 
-// Output: [6, 28, 496, 8128]
-console.log(findPerfectNumbersUpTo(10000));
+console.log(perfectNums(10000));
